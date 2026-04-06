@@ -12,16 +12,34 @@
 <body>
   <main class="page">
     <section class="hero">
-      <header class="hero-nav">
-        <a class="logo" href="#" aria-label="Agrimo home">
-          <img src="https://agrimo-demo.pbminfotech.com/demo1/wp-content/uploads/sites/2/2024/03/logo-white.svg" alt="Agrimo">
-        </a>
-        <div class="hero-actions">
-          <button class="menu-btn" type="button" aria-label="Open menu">☰</button>
-          <a class="touch-btn" href="#">Get In Touch</a>
+      <div class="navbar">
+        <div class="logo"><span>A</span>grimo</div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#">HOME</a>
+          <a href="#">PAGES</a>
+          <a href="#">SERVICES</a>
+          <a href="#">PORTFOLIO</a>
+          <a href="#">BLOG</a>
+          <a href="#">CONTACT US</a>
+        </nav>
+
+        <div class="right-section">
+          <p class="call">
+            Call us Now<br>
+            <strong>+1 (212) 255-511</strong>
+          </p>
+
+          <button class="search" type="button" onclick="searchClick()" aria-label="Search">&#128269;</button>
+
+          <a class="btn" href="#">Get In Touch</a>
         </div>
-      </header>
-      <h1>About Us</h1>
+      </div>
+
+      <div class="hero-text">
+        <h1>About Us</h1>
+        <p class="breadcrumb">AGRIMO &nbsp;&nbsp; ABOUT US</p>
+      </div>
     </section>
 
     <section class="about section-gap">
@@ -158,5 +176,10 @@
       </div>
     </footer>
   </main>
+  <script>
+    function searchClick() {
+      alert("Search clicked!");
+    }
+  </script>
 </body>
 </html>
